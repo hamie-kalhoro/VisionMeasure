@@ -2,6 +2,23 @@
 
 An interactive, high-precision computer vision measurement and posture tracking workspace. The system combines a modern, futuristic glassmorphic UI with robust back-end geometric analysis and pose detection.
 
+> [!NOTE]
+> **VisionMeasure** was created out of necessity to measure geometric angles because the founder did not have a physical geometric protractor/measurer available.
+
+## 📸 Workspace Showcase
+
+Here is a visual overview of the VisionMeasure workspace showing the high-precision measurements, live tracking, and interactive analysis interface:
+
+<p align="center">
+  <img src="frontend/public/screenshots/Screenshot%202026-05-20%20101748.png" alt="VisionMeasure Dashboard Overview" width="48%" />
+  <img src="frontend/public/screenshots/Screenshot%202026-05-20%20101805.png" alt="Angle and Ruler Mode Workspace" width="48%" />
+</p>
+<p align="center">
+  <img src="frontend/public/screenshots/Screenshot%202026-05-19%20132632.png" alt="Live Pose Estimation & Landmark Tracking" width="48%" />
+  <img src="frontend/public/screenshots/WhatsApp%20Image%202026-05-20%20at%2010.27.40%20AM.jpeg" alt="Precision Geometric Tracing & Analysis" width="48%" />
+</p>
+
+
 ## 🚀 Features
 
 - 📏 **Ruler Mode:** Calculate real-time pixel distances between points.
